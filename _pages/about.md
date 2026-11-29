@@ -13,8 +13,8 @@ profile:
     <p>Baker Hall 225C</p>
     <p>5000 Forbes Avenue</p>
     <p>Pittsburgh, PA 15213</p>
-    <p><a href="{{ '/assets/pdf/Maxam%20Daniels%20CV%20Fall%202026.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> CV (PDF)</a></p>
-
+    <p><a href="/assets/pdf/Maxam%20Daniels%20CV%20Fall%202026.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> CV (PDF)</a></p>
+    
 selected_papers: false  # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
 
