@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Doctoral Student @ Carnegie Mellon History Department
+subtitle: Doctoral Student @ Carnegie Mellon History Department. Views are author's. Site is Work in Progress. 
 
 profile:
   align: right
@@ -27,11 +27,14 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-**Education**
-MA in History, State University of New York at Albany, 2025
+**Education** 
+
+MA in History, State University of New York at Albany, 2025 
+
 BA in History, State University of New York at Albany, 2024
 
-**Interest Areas**
+**Interest Areas** 
+
 Environmental History; Social History; Latin American History; History of Revolutions;
 
 My research roots in the Chilean Revolution and its aftermath. I examine the Complejo Forestal y Maderero Panguipulli, a worker-run forestry company that branched over 400,000 hectares of Andean rainforests, and sprouted the largest insurgency against the dictatorship of Augusto Pinochet. Panguipulli serves as a case study in how revolutionaries shape the environment as well as how the environment shapes revolution. Broadly, I am fascinated by the alternative ways in which humanity has structured itself and our environment.
