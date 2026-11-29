@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Doctoral Student @ Carnegie Mellon History Departmeny
+subtitle: Doctoral Student @ Carnegie Mellon History Department
 
 profile:
   align: right
