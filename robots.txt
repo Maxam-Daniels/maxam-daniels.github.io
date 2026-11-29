@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://maxam-daniels.github.iohttps://maxam-daniels.github.io/sitemap.xml
+Sitemap: https://maxam-daniels.github.io/sitemap.xml
