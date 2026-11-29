@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Doctoral Student @ Carnegie Mellon History Department. Views are author's. Site is Work in Progress. 
 
